@@ -1,7 +1,7 @@
 # Welcome to the Hello-World (program) on wiki!
 The hello program is a basic program, that can be developed in various ways.
 
-Because this program uses the GNU GENERAL PUBLIC LICENSE V3, it is free software.
+Because The Hello-World program uses the GNU GENERAL PUBLIC LICENSE V3, it is free software.
 
 The _current_ source code can be found on [https://github.com/Seth1024T/Hello-World/](https://github.com/Seth1024T/Hello-World/)
 
