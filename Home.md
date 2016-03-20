@@ -5,6 +5,13 @@ Because The Hello-World program uses the GNU GENERAL PUBLIC LICENSE V3, it is fr
 
 The _current_ source code can be found on [https://github.com/Seth1024T/Hello-World/](https://github.com/Seth1024T/Hello-World/)
 
-While you might produce a fork for this project, you can also 
+There's a lot of interesting things that can be done to the Hello-World program, so that it also allows new users of Ruby to learn the about the ruby language language.
+
+While programmers might produce a fork for this project (the Hello-World program), and have the creator of the source code merge that computer code into the original source code, This might take some time as it is uncertain how often the author will check github.
+
+Should the creator of the Hello-World program reject your fork, and not merge it, that does not mean that the your program is not valid, nor does it mean that it's not a good idea; if you like the fork you make, it's still possible to keep working on it, or to keep on using the forked program that you make.
+___
+<h4>The license used for this document is shown below</h4>
+The document's license has been chosen: based on the idea, that this is a document is about a specific program called Hello-World.
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nd/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nd/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons Attribution-NoDerivatives 4.0 International License</a>.
