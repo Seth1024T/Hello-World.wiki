@@ -1,5 +1,5 @@
 # Welcome to the Hello-World (program) on wiki!
-The hello program is a basic program, that can be developed in various ways.
+The hello program is a basic program: it just says hello world as a core function, but the program can be developed in various ways (including the ability to say hello in various languages for example).
 
 Because The Hello-World program uses the GNU GENERAL PUBLIC LICENSE V3, it is free software.
 
