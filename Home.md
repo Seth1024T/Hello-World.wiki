@@ -5,7 +5,7 @@ Because The Hello-World program uses the GNU GENERAL PUBLIC LICENSE V3, it is fr
 
 The _current_ source code can be found on [https://github.com/Seth1024T/Hello-World/](https://github.com/Seth1024T/Hello-World/)
 
-There's a lot of interesting things that can be done to the Hello-World program, so that it also allows new users of Ruby to learn a lot more about the Ruby language and producing documentation for the computer code. Adding in extra code will also allow for that code to be documented on this github wiki page.
+There's a lot of interesting things that can be done to the Hello-World program, so that it also allows new users of Ruby to learn a lot more about the Ruby language and producing documentation for the computer code. Adding in extra code will also allow for that code to be documented on this github wiki page. For example variables, functions and classes are often mentioned in documents such as this.
 
 While programmers might produce a fork for this project (the Hello-World program), and have the creator of the source code merge that computer code into the original source code, This might take some time as it is uncertain how often the author will check github.
 
