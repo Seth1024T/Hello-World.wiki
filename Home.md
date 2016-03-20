@@ -1,11 +1,11 @@
 # Welcome to the Hello-World (program) on wiki!
 The hello program is a basic program: it just says hello world as a core function, but the program can be developed in various ways (including the ability to say hello in various languages for example).
 
-Because The Hello-World program uses the GNU GENERAL PUBLIC LICENSE V3, it is free software.
+Because The Hello-World program uses the GNU GENERAL PUBLIC LICENSE V3, it is free software. More information about GNU licenses can be found here: [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/)
 
 The _current_ source code can be found on [https://github.com/Seth1024T/Hello-World/](https://github.com/Seth1024T/Hello-World/)
 
-There's a lot of interesting things that can be done to the Hello-World program, so that it also allows new users of Ruby to learn the about the Ruby language.
+There's a lot of interesting things that can be done to the Hello-World program, so that it also allows new users of Ruby to learn the about the Ruby language. Adding in extra code will also allow for that code to be documented on this github wiki page.
 
 While programmers might produce a fork for this project (the Hello-World program), and have the creator of the source code merge that computer code into the original source code, This might take some time as it is uncertain how often the author will check github.
 
