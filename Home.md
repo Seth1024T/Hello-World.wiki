@@ -13,7 +13,7 @@ Should the creator of the Hello-World program reject your fork, and not merge it
 # Hello World Functions
 * display(anything="- - - - - - - - - - - -")<br/>
 * blankline<br/>
-# Variables and arrays
+<h1>Variables and arrays</h1>
 * Decoration1; holds a text string<br/>
 # How Version Control Works
 This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o<br/>
