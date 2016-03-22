@@ -27,6 +27,8 @@ teams may also work on increasing or decreasing features that will be merged int
 <p>Once the release version is ready, users are informed about the update, and the release version is merged 
 with the live version. This makes sure the live version is not constantly updated, and reduces the chances 
 that users will get upset.</p>
+<p>The version number reflects the seriousness of the changes from bug fixes (possibly called patches), updates
+or reduction in functionality, or a new release version that has been authorized by the main developer.</p>
 This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o<br/>
 1) live version (release)<br/>
 2) The developer who works on managing the live version, and over-viewing major merges into the new release. 
