@@ -13,7 +13,9 @@ Should the creator of the Hello-World program reject your fork, and not merge it
 # How Version Control Works
 This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o<br/>
 1) live version (release)<br/>
-2) The developer who works on managing the live version<br/>
+2) The developer who works on managing the live version, and over-viewing major merges into the new release. 
+Some developers may also over-view every change, while others may take a more relaxed role and delegate work
+out to various people.<br/>
 3) Bug fixes to (called hot fixes) to live version<br/>
 4) Adding new features (and in some cases reducing features), once ready they go to the developer for final checking.<br/>
 5) Releases is an update to the live version, once the developer okays it, the release version is updated, it exists
