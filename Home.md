@@ -10,6 +10,19 @@ There's a lot of interesting things that can be done to the Hello-World program,
 While programmers might produce a fork for this project (the Hello-World program), and have the creator of the source code merge that computer code into the original source code, This might take some time as it is uncertain how often the author will check github.
 
 Should the creator of the Hello-World program reject your fork, and not merge it, that does not mean that the your program is not valid, nor does it mean that it's not a good idea; if you like the fork you make, it's still possible to keep working on it, or to keep on using the forked program that you make.
+# How Version Control Works
+This video gives a brief overview of the different paths that software (including websites) can take.
+1) live version (release)
+2) The developer who works on managing the live version
+3) Bug fixes to (called hot fixes) to live version
+4) Adding new features (and in some cases reducing features), once ready they go to the developer for final checking
+5) Releases is an update to the live version, once the developer okays it, the release version is updated, it exists
+on a separate branch, until it is merged with the live version and gives a chance for developers to inform users of
+what new directions the live version is taking--from increased functions, reduced functions, or even closing down.
+Closing down for Hello World might occur if Ruby ceases to be popular and some other programming language takes its
+place; for example: natural language programming might easier to use then Ruby.
+
+The version numbering system often increments based on bug fixes, new features, reduced features, and major updates (releases).
 ___
 <h4>The license used for this document is shown below</h4>
 The document's license has been chosen: based on the idea, that this is a document is about a specific program called Hello-World.
