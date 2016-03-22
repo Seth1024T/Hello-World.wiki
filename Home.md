@@ -24,6 +24,9 @@ Should the creator of the Hello-World program reject your fork, and not merge it
 new path called the developer path, which is merged to the release path on occasions. teams may also take from
 the released path, so bug fixes can be worked on, and merged back into the live release (and the new release). 
 teams may also work on increasing or decreasing features that will be merged into the developer path.</p>
+<p>Once the release version is ready, users are informed about the update, and the release version is merged 
+with the live version. This makes sure the live version is not constantly updated, and reduces the chances 
+that users will get upset.</p>
 This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o<br/>
 1) live version (release)<br/>
 2) The developer who works on managing the live version, and over-viewing major merges into the new release. 
