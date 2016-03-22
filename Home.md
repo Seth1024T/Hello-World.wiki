@@ -11,10 +11,14 @@ While programmers might produce a fork for this project (the Hello-World program
 
 Should the creator of the Hello-World program reject your fork, and not merge it, that does not mean that the your program is not valid, nor does it mean that it's not a good idea; if you like the fork you make, it's still possible to keep working on it, or to keep on using the forked program that you make.
 <h1>Hello World Functions</h1>
-* display(anything="- - - - - - - - - - - -")<br/>
-* blankline<br/>
+<ul>
+<li>display(anything="- - - - - - - - - - - -")</li>
+<li>blankline</li>
+</ul>
 <h1>Variables and arrays</h1>
-* Decoration1; holds a text string<br/>
+<ul>
+<li>Decoration1; holds a text string</li>
+</ul>
 <h1>How Version Control Works</h1>
 This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o<br/>
 1) live version (release)<br/>
