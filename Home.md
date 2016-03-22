@@ -11,7 +11,7 @@ While programmers might produce a fork for this project (the Hello-World program
 
 Should the creator of the Hello-World program reject your fork, and not merge it, that does not mean that the your program is not valid, nor does it mean that it's not a good idea; if you like the fork you make, it's still possible to keep working on it, or to keep on using the forked program that you make.
 # How Version Control Works
-This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o
+This video gives a brief overview of the different paths that software (including websites) can take: https://youtu.be/BEXAx1qPm-o<br/>
 1) live version (release)<br/>
 2) The developer who works on managing the live version<br/>
 3) Bug fixes to (called hot fixes) to live version<br/>
